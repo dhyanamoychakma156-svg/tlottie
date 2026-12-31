@@ -8,7 +8,7 @@ Library for drawing [lottie animations](https://en.wikipedia.org/wiki/Lottie_(fi
 - Support of rendering into only alpha channel bitmap.
 - Safe. Lottie JSON is treated as untrusted input.
 - Zero[^1] dependencies.
-
+ 
 ### Building (Native)
 
 ```bash
